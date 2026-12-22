@@ -10,7 +10,7 @@ CS undergrad at Oregon State University (Honors Scholar Track B, with an approve
 
 ## Research
 
-Undergraduate researcher at OSU's TRUE (Trustworthy and Responsible) AI Lab and URSA Engage award recipient, running LLM fault-injection experiments with the lab's harness on an 8× A40 Slurm cluster. I co-authored a manuscript on cross-scale model resilience across 8B–32B target models, now under review, contributing the experiments, benchmarks and accuracy/fault-tolerance trade-off analysis. Separately from the manuscript, I compared 7 defense configurations on Llama-3-8B across 2 bit-flip attack types and 3 benchmarks (GSM8K, DROP and TriviaQA). Analyzing CSMR's results under the same attacks, I showed that every fault it detected was also corrected, so residual failures are detection failures rather than repair failures. *(code private — lab-owned, until publication)*
+Undergraduate researcher at OSU's TRUE (Trustworthy and Responsible) AI Lab, selected for OSU's URSA Engage undergraduate research program, running LLM fault-injection experiments with the lab's harness on an 8× A40 Slurm cluster. I co-authored a manuscript on cross-scale model resilience across 8B–32B target models, now under review, contributing the experiments, benchmarks and accuracy/fault-tolerance trade-off analysis. Separately from the manuscript, I compared 7 defense configurations on Llama-3-8B across 2 bit-flip attack types and 3 benchmarks (GSM8K, DROP and TriviaQA). Analyzing CSMR's results under the same attacks, I showed that every fault it detected was also corrected, so residual failures are detection failures rather than repair failures. *(code private — lab-owned, until publication)*
 
 ## Coursework
 
